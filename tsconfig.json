@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    /* Base Options */
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "esModuleInterop": true,
+    "resolveJsonModule": true, // Allows importing JSON files.
+    "sourceMap": true, // Essential for debugging.
+
+    /* Directory Structure */
+    "outDir": "./dist",
+    "rootDir": "./src",
+
+    /* Strictness & Code Quality */
+    "strict": true,
+    "forceConsistentCasingInFileNames": true, // Enforces case-sensitive file naming.
+    "noUnusedLocals": true, // Reports unused local variables.
+    "noUnusedParameters": true, // Reports unused function parameters.
+
+    /* Performance */
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"], // Specifies which files to compile.
+  "exclude": ["node_modules"] // Specifies which files/folders to skip.
+}
