@@ -14,7 +14,17 @@
   "scripts": {
     "dev": "tsx watch src/cli.ts",
     "build": "tsc && cp -r public dist/",
+    "build:win": "pnpm run build && pkg .",
     "start": "node dist/cli.js"
+  },
+  "pkg": {
+    "assets": [
+      "dist/public/**/*"
+    ],
+    "targets": [
+      "node18-win-x64"
+    ],
+    "outputPath": "release"
   },
   "keywords": [
     "cli",
@@ -46,6 +56,7 @@
     "@types/express": "^5.0.3",
     "@types/multer": "^2.0.0",
     "@types/node": "^24.6.2",
+    "pkg": "^5.8.1",
     "tsx": "^4.20.6",
     "typescript": "^5.9.3"
   }
